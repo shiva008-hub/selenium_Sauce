@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite" parallel="tests" thread-count="2">
+  <test name="test001">
+    <classes>
+      <class name="SauceDemo.test001"/>
+    </classes>
+  </test>
+  <test name="test002">
+    <classes>
+      <class name="SauceDemo.test002"/>
+    </classes>
+  </test>
+</suite>
